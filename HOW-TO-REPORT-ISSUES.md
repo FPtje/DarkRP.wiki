@@ -7,8 +7,8 @@ THE GITHUB ISSUES PAGE IS NOT FOR YOUR OWN DARKRP ISSUES, IT'S ABOUT BUGS AND FE
 - Don't post an issue just saying something doesn't work. I don't give a fuck if it "Doesn't work", give me details, errors, console logs and tell my why you think it really is my fault and that you think you didn't fuck this shit up yourself.
 - Don't open issues to ask questions. If you just want to ask a question, it's probably not a bug or a feature request. Fuck off and go elsewhere.
 - If your server starts on sandbox, you fucked it up yourself. Don't post an issue.
-- If you have this error: "couldn't include file darkrp\gamemode\cl_init.lua (File not found)" you fucked it up yourself. Don't post an issue.
 - Don't post duplicate issues. Search first. 
+- If you have this error: **"couldn't include file darkrp\gamemode\cl_init.lua (File not found)"** you fucked it up yourself. Don't post an issue. I am not here to fix your own god damn fuckups.
 
 Failure to follow these rules might get you blocked. You're a cunt.
 
