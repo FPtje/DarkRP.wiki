@@ -9,6 +9,7 @@ THE GITHUB ISSUES PAGE IS NOT FOR YOUR OWN DARKRP ISSUES, IT'S ABOUT BUGS AND FE
 - If your server starts on sandbox, you fucked it up yourself. Don't post an issue.
 - Don't post duplicate issues. Search first. 
 - If you have this error: **"couldn't include file darkrp\gamemode\cl_init.lua (File not found)"** you fucked it up yourself. Don't post an issue. I am not here to fix your own god damn fuckups.
+- If your mayor cannot work with laws, control lockdowns or start a lottery then you failed to update correctly or you copy and pasted someone else's outdated mayor job over yours. Your fault.
 - **Don't report issues from servers you just play on**. This is retarded, go to the server owner with your problem. I'm not responsible for _every_ server that runs DarkRP.
 
 Failure to follow these rules might get you blocked. You're a cunt.
