@@ -1,5 +1,5 @@
 # More importantly, how NOT to report issues:
-- Ask for help first on the forum. [forum.darkrp.com](forum.darkrp.com).
+- Ask for help first on the forum. http://forum.darkrp.com/.
 - Don't ask for help. I'm not a troubleshooter, besides, it's way more effective to ask on a forum.
 THE GITHUB ISSUES PAGE IS NOT FOR YOUR OWN DARKRP ISSUES, IT'S ABOUT BUGS AND FEATURE REQUESTS IN DARKRP
 - Don't ask me to make ridiculously big things. Big things are usually supposed to be another mod.
